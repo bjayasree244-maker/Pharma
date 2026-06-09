@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Pharmacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styleph.css">
+<script src="scriptph.js"></script>
+</head>
+<body>
+<!-- Greeting Bar -->
+<div id="greeting-bar"></div>
+
+<!-- Header -->
+<header>
+  <div class="header-inner">
+    <div class="logo" onclick="showPage('home')">
+      <div class="logo-icon">💊</div>
+      <div class="logo-text">
+        <h1>ABC Pharmacy</h1>
+        <p>Your trusted healthcare partner</p>
+      </div>
+    </div>
+    <nav id="main-nav">
+      <button onclick="showPage('home')" class="active" data-page="home">Home</button>
+      <button onclick="showPage('about')" data-page="about">About</button>
+      <button onclick="showPage('register')" data-page="register">Register</button>
+      <button onclick="showPage('medicines')" data-page="medicines">Medicines</button>
+      <button onclick="showPage('orders')" data-page="orders">Orders</button>
+      <button onclick="showPage('feedback')" data-page="feedback">Feedback</button>
+    </nav>
+  </div>
+</header>
+
+<!--HOME PAGE-->
+<div class="page active" id="page-home">
+
+  <div class="hero">
+    <h2>Quality Medicines,<br><span>Trusted Care</span></h2>
+    <p>Serving your health needs with genuine products and expert guidance</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary" onclick="showPage('register')">Register Now</button>
+      <button class="btn btn-outline" onclick="showPage('about')">Learn More</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="section-title">Our Services</div>
+    <div class="section-sub">Everything you need for your healthcare</div>
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-icon">🏥</span>
+        <h3>Medicine Availability</h3>
+        <p>Wide range of genuine, certified medicines always in stock.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🛒</span>
+        <h3>Online Ordering</h3>
+        <p>Order medicines from the comfort of your home with ease.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📍</span>
+        <h3>Multiple Branches</h3>
+        <p>Conveniently located branches across Karnataka.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🤝</span>
+        <h3>Customer Support</h3>
+        <p>Friendly staff and 24/7 support for all your queries.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Why Choose Us</div>
+    <div class="section-sub">Trusted by thousands of customers</div>
+    <div class="cards-grid">
+      <div class="card"><span class="card-icon">✅</span><h3>Genuine Medicines</h3><p>Every product is certified and quality-checked.</p></div>
+      <div class="card"><span class="card-icon">💰</span><h3>Affordable Prices</h3><p>Best prices without compromising on quality.</p></div>
+      <div class="card"><span class="card-icon">⚡</span><h3>Fast Service</h3><p>Quick processing and timely home delivery.</p></div>
+      <div class="card"><span class="card-icon">👨‍⚕️</span><h3>Expert Staff</h3><p>Trained pharmacists to guide your medication needs.</p></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">What Our Customers Say</div>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"Very fast service and genuine medicines! I've been a loyal customer for 3 years."</p>
+        <div class="author">— Ramesh K., Bangalore</div>
+      </div>
+      <div class="testimonial">
+        <p>"Affordable prices and friendly staff. Best pharmacy in the city!"</p>
+        <div class="author">— Sneha M., Mysore</div>
+      </div>
+      <div class="testimonial">
+        <p>"The online ordering is so convenient. Delivery was on time, every time."</p>
+        <div class="author">— Vijay R., Hubli</div>
+      </div>
+      <div class="testimonial">
+        <p>"Professional pharmacists who actually explain medications properly."</p>
+        <div class="author">— Priya S., Mangalore</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Working Hours</div>
+    <div class="card" style="max-width:400px;">
+      <table class="hours-table" style="box-shadow:none;">
+        <tr><td>Monday – Saturday</td><td>9:00 AM – 9:00 PM</td></tr>
+        <tr><td>Sunday</td><td>10:00 AM – 6:00 PM</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!--ABOUT PAGE-->
+<div class="page" id="page-about">
+  <div class="hero" style="padding:50px 24px 40px;">
+    <h2>About <span>ABC Pharmacy</span></h2>
+    <p>Our story, mission, and branches across Karnataka</p>
+  </div>
+
+  <div class="container">
+    <div class="section-title">Our Story</div>
+    <div class="section-sub">From a small store to a trusted healthcare chain</div>
+    <div class="card">
+      <p style="line-height:1.8;color:var(--gray-600);">
+        ABC Pharmacy started as a small medical store with a single vision: provide safe, reliable, and affordable medicines to every customer. Over the years, we've grown into a trusted healthcare provider with multiple branches across Karnataka. Every product we stock is certified, quality-checked, and sourced from reputable manufacturers. Our team of trained pharmacists is always ready to guide you with medication queries and health advice.
+      </p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Our Mission</div>
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-icon">🎯</span>
+        <h3>Safety First</h3>
+        <p>Every medicine is verified, certified, and safe for consumption.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💡</span>
+        <h3>Accessibility</h3>
+        <p>Affordable healthcare solutions available to everyone in our community.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🌱</span>
+        <h3>Community Care</h3>
+        <p>We reinvest in our communities by supporting local health initiatives.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Our Branches</div>
+    <div class="section-sub">Find us across Karnataka</div>
+    <div class="branches-grid">
+      <div class="branch-card">
+        <h3>🏢 Main Branch</h3>
+        <div class="branch-info">
+          <div><strong>Location:</strong> Bangalore</div>
+          <div><strong>Phone:</strong> +91 98765 43210</div>
+          <div><strong>Email:</strong> bangalore@abcpharmacy.com</div>
+          <div><strong>Hours:</strong> Mon–Sat 9AM–9PM</div>
+        </div>
+      </div>
+      <div class="branch-card">
+        <h3>🏢 City Branch</h3>
+        <div class="branch-info">
+          <div><strong>Location:</strong> Mysore</div>
+          <div><strong>Phone:</strong> +91 91234 56780</div>
+          <div><strong>Email:</strong> mysore@abcpharmacy.com</div>
+          <div><strong>Hours:</strong> Mon–Sat 9AM–9PM</div>
+        </div>
+      </div>
+      <div class="branch-card">
+        <h3>🏢 North Branch</h3>
+        <div class="branch-info">
+          <div><strong>Location:</strong> Hubli</div>
+          <div><strong>Phone:</strong> +91 99887 76655</div>
+          <div><strong>Email:</strong> hubli@abcpharmacy.com</div>
+          <div><strong>Hours:</strong> Mon–Sat 9AM–9PM</div>
+        </div>
+      </div>
+      <div class="branch-card">
+        <h3>🏢 South Branch</h3>
+        <div class="branch-info">
+          <div><strong>Location:</strong> Mangalore</div>
+          <div><strong>Phone:</strong> +91 98712 34560</div>
+          <div><strong>Email:</strong> mangalore@abcpharmacy.com</div>
+          <div><strong>Hours:</strong> Mon–Sat 9AM–9PM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--REGISTER PAGE (Customer only)-->
+<div class="page" id="page-register">
+  <div class="hero" style="padding:50px 24px 40px;">
+    <h2>Create Your <span>Account</span></h2>
+    <p>Register as a customer to access orders and more</p>
+  </div>
+
+  <div class="container-sm">
+    <div class="form-card">
+      <div class="form-title">Registration Form</div>
+      <div class="form-subtitle">Fill in the details below — all fields are required</div>
+
+      <div id="reg-success" class="alert alert-success">✅ Registration successful! Welcome to ABC Pharmacy.</div>
+      <div id="reg-error" class="alert alert-error">⚠️ Please fix the errors below and try again.</div>
+
+      <form id="reg-form" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" placeholder="e.g. Ramesh Kumar">
+            <div class="error-msg" id="err-name">Please enter your full name.</div>
+          </div>
+          <div class="form-group">
+            <label for="reg-userid">User ID</label>
+            <div class="userid-row">
+              <input type="text" id="reg-userid" placeholder="Auto-generate or type">
+              <button type="button" class="btn btn-teal btn-sm" onclick="generateUserId()">Generate</button>
+            </div>
+            <div class="error-msg" id="err-userid">User ID must be letters and numbers only.</div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" placeholder="you@example.com">
+            <div class="error-msg" id="err-email">Enter a valid email address.</div>
+          </div>
+          <div class="form-group">
+            <label for="reg-phone">Phone Number</label>
+            <input type="tel" id="reg-phone" placeholder="10-digit number">
+            <div class="error-msg" id="err-phone">Enter a valid 10-digit phone number.</div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-dob">Date of Birth</label>
+            <input type="date" id="reg-dob">
+            <div class="error-msg" id="err-dob">Please select your date of birth.</div>
+          </div>
+          <div class="form-group">
+            <label>Gender</label>
+            <div class="radio-group" style="margin-top:8px;">
+              <label class="radio-label"><input type="radio" name="gender" value="Male"> Male</label>
+              <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+              <label class="radio-label"><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <div class="error-msg" id="err-gender">Please select your gender.</div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-password">Password</label>
+            <input type="password" id="reg-password" placeholder="Min. 6 characters">
+            <div class="error-msg" id="err-password">Password must be at least 6 characters.</div>
+          </div>
+          <div class="form-group">
+            <label for="reg-confirm">Confirm Password</label>
+            <input type="password" id="reg-confirm" placeholder="Re-enter password">
+            <div class="error-msg" id="err-confirm">Passwords do not match.</div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-address">Address</label>
+          <textarea id="reg-address" placeholder="Your full delivery address"></textarea>
+          <div class="error-msg" id="err-address">Please enter your address.</div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button type="submit" class="btn btn-teal">Create Account</button>
+          <button type="button" class="btn" style="background:var(--gray-200);color:var(--gray-800);" onclick="resetRegForm()">Clear</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+
+<!--MEDICINES PAGE (Pharmacy / Password Protected) -->
+<div class="page" id="page-medicines">
+
+  <!-- Lock Screen -->
+  <div class="lock-screen" id="med-lock">
+    <div class="lock-box">
+      <span class="lock-icon">🔒</span>
+      <h2>Pharmacy Access Only</h2>
+      <p>Enter the pharmacy password to manage medicines</p>
+      <div id="med-lock-err" class="alert alert-error" style="text-align:left;">Incorrect password. Try again.</div>
+      <div class="form-group">
+        <input type="password" id="med-pw-input" placeholder="Enter pharmacy password">
+      </div>
+      <button class="btn btn-teal" style="width:100%;" onclick="checkMedPw()">Unlock</button>
+    </div>
+  </div>
+
+  <!-- Medicine Management (unlocked) -->
+  <div id="med-content" style="display:none;">
+    <div class="hero" style="padding:40px 24px 30px;">
+      <h2>Medicine <span>Management</span></h2>
+      <p>Add, view and manage the medicine inventory</p>
+    </div>
+
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;">
+        <div>
+          <div class="section-title">Add Medicine</div>
+          <div class="section-sub">Fill the form to add a new medicine to the list</div>
+        </div>
+        <button class="btn btn-sm" style="background:var(--gray-200);color:var(--gray-800);" onclick="lockMed()">🔒 Lock</button>
+      </div>
+
+      <div class="card" style="margin-bottom:32px;">
+        <form id="med-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m-id">Medicine ID</label>
+              <input type="text" id="m-id" placeholder="e.g. MED001" required>
+            </div>
+            <div class="form-group">
+              <label for="m-name">Medicine Name</label>
+              <input type="text" id="m-name" placeholder="e.g. Paracetamol" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m-usage">Usage</label>
+              <input type="text" id="m-usage" placeholder="e.g. Fever, Headache" required>
+            </div>
+            <div class="form-group">
+              <label for="m-timing">Timing</label>
+              <select id="m-timing">
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Night</option>
+                <option>Morning & Night</option>
+                <option>Three times a day</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m-qty">Quantity</label>
+              <input type="number" id="m-qty" placeholder="e.g. 100" min="0" required>
+            </div>
+            <div class="form-group">
+              <label for="m-price">Price (₹)</label>
+              <input type="number" id="m-price" placeholder="e.g. 25.00" min="0" step="0.01" required>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button type="submit" class="btn btn-teal btn-sm">Add Medicine</button>
+            <button type="reset" class="btn btn-sm" style="background:var(--gray-200);color:var(--gray-800);">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="section-title">Medicine List</div>
+      <div class="section-sub" id="med-count">No medicines added yet</div>
+      <div class="table-wrap">
+        <table id="med-table">
+          <thead>
+            <tr>
+              <th>Medicine ID</th>
+              <th>Medicine Name</th>
+              <th>Usage</th>
+              <th>Timing</th>
+              <th>Quantity</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody id="med-tbody">
+            <tr><td colspan="6" style="text-align:center;color:var(--gray-400);padding:30px;">No medicines added yet. Use the form above.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--ORDERS PAGE (Pharmacy / Password Protected) -->
+<div class="page" id="page-orders">
+
+  <div class="lock-screen" id="ord-lock">
+    <div class="lock-box">
+      <span class="lock-icon">🔒</span>
+      <h2>Pharmacy Access Only</h2>
+      <p>Enter the pharmacy password to manage orders</p>
+      <div id="ord-lock-err" class="alert alert-error" style="text-align:left;">Incorrect password. Try again.</div>
+      <div class="form-group">
+        <input type="password" id="ord-pw-input" placeholder="Enter pharmacy password">
+      </div>
+      <button class="btn btn-teal" style="width:100%;" onclick="checkOrdPw()">Unlock</button>
+    </div>
+  </div>
+
+  <div id="ord-content" style="display:none;">
+    <div class="hero" style="padding:40px 24px 30px;">
+      <h2>Order <span>Management</span></h2>
+      <p>Track and manage medicine orders</p>
+    </div>
+
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;">
+        <div>
+          <div class="section-title">Add New Order</div>
+          <div class="section-sub">Fill the form to add a new order</div>
+        </div>
+        <button class="btn btn-sm" style="background:var(--gray-200);color:var(--gray-800);" onclick="lockOrd()">🔒 Lock</button>
+      </div>
+
+      <div class="card" style="margin-bottom:32px;">
+        <form id="ord-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="o-id">Order ID</label>
+              <input type="text" id="o-id" placeholder="e.g. ORD001" required>
+            </div>
+            <div class="form-group">
+              <label for="o-hospital">Hospital Name</label>
+              <input type="text" id="o-hospital" placeholder="e.g. City Hospital" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="o-medicine">Medicine Name</label>
+              <input type="text" id="o-medicine" placeholder="e.g. Paracetamol" required>
+            </div>
+            <div class="form-group">
+              <label for="o-qty">Quantity</label>
+              <input type="number" id="o-qty" placeholder="e.g. 20" min="1" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="o-cname">Customer Name</label>
+              <input type="text" id="o-cname" placeholder="e.g. Ravi Kumar">
+            </div>
+            <div class="form-group">
+              <label for="o-userid">Customer User ID</label>
+              <input type="text" id="o-userid" placeholder="e.g. RAV1234">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="o-address">Delivery Address</label>
+            <textarea id="o-address" rows="2" placeholder="Full delivery address"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="o-status">Status</label>
+            <select id="o-status">
+              <option>Pending</option>
+              <option>Processing</option>
+              <option>Delivered</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button type="submit" class="btn btn-teal btn-sm">Save Order</button>
+            <button type="reset" class="btn btn-sm" style="background:var(--gray-200);color:var(--gray-800);">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="section-title">Order List</div>
+      <div class="table-wrap">
+        <table id="ord-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Hospital</th>
+              <th>Medicine</th>
+              <th>Qty</th>
+              <th>Customer</th>
+              <th>Address</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="ord-tbody">
+            <tr><td>O101</td><td>City Hospital</td><td>Paracetamol</td><td>20</td><td>Ravi Kumar</td><td>Bangalore</td><td><span class="badge badge-pending">Pending</span></td></tr>
+            <tr><td>O102</td><td>Apollo Hospital</td><td>Crocin</td><td>10</td><td>Anita</td><td>Hyderabad</td><td><span class="badge badge-delivered">Delivered</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--FEEDBACK PAGE (Both)-->
+<div class="page" id="page-feedback">
+  <div class="hero" style="padding:50px 24px 40px;">
+    <h2>Share Your <span>Feedback</span></h2>
+    <p>Your opinion helps us serve you better</p>
+  </div>
+
+  <div class="container-sm">
+    <div class="form-card">
+      <div class="form-title">Feedback Form</div>
+      <div class="form-subtitle">We read every message and appreciate your time</div>
+
+      <div id="fb-success" class="alert alert-success">✅ Thank you! Your feedback has been submitted.</div>
+
+      <form id="fb-form">
+        <div class="form-group">
+          <label for="fb-name">Your Name</label>
+          <input type="text" id="fb-name" placeholder="e.g. Ramesh Kumar">
+        </div>
+        <div class="form-group">
+          <label for="fb-email">Email Address</label>
+          <input type="email" id="fb-email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="fb-rating">Rating</label>
+          <select id="fb-rating">
+            <option value="">Select a rating</option>
+            <option>⭐⭐⭐⭐⭐ Excellent</option>
+            <option>⭐⭐⭐⭐ Good</option>
+            <option>⭐⭐⭐ Average</option>
+            <option>⭐⭐ Poor</option>
+            <option>⭐ Very Poor</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fb-text">Your Feedback</label>
+          <textarea id="fb-text" rows="5" placeholder="Tell us about your experience..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-teal">Submit Feedback</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="#" onclick="showPage('home');return false;">Home</a>
+    <a href="#" onclick="showPage('about');return false;">About</a>
+    <a href="#" onclick="showPage('register');return false;">Register</a>
+    <a href="#" onclick="showPage('feedback');return false;">Feedback</a>
+  </div>
+  <p>📧 abcpharmacy@gmail.com &nbsp;|&nbsp; 📞 +91 79230 23038</p>
+  <p style="margin-top:6px;font-size:12px;opacity:0.6;">© 2026 ABC Pharmacy. All rights reserved.</p>
+</footer>
+</body>
+</html>
